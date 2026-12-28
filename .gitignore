@@ -1,2 +1,25 @@
+# macOS
 .DS_Store
-.vercel
+.AppleDouble
+.LSOverride
+._*
+
+# Editors and local tooling
+.idea/
+*.swp
+*.swo
+*~
+.vscode/*
+!.vscode/settings.json
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+
+# Logs and env files
+*.log
+npm-debug.log*
+.env
+.env.*
+!.env.example
