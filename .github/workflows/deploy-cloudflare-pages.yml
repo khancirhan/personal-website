@@ -26,7 +26,7 @@ jobs:
             - name: Assemble dist
               run: |
                   mkdir dist
-                  cp *.html styles.css favicon.svg _headers dist/
+                  cp *.html styles.css favicon.svg _headers sitemap.xml robots.txt dist/
                   cp -R images dist/
 
             - name: Deploy
